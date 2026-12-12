@@ -38,7 +38,7 @@ let localMessages = [
     name: "Siti Aisyah",
     email: "siti@example.com",
     message:
-      "Portofolionya keren Kak Hendrik! Sukses selalu untuk program EKSIS!",
+      "Portofolionya keren Mas Ilham! Sukses selalu untuk program EKSIS!",
     created_at: new Date(Date.now() - 10800000).toISOString(),
   },
   {
